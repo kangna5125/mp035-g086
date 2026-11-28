@@ -105,3 +105,27 @@
 **Commits today:**
 - (merge commit from `origin/main` + Day 4 log update)
 **Next:** Wait for Person 2 (retrain) and Person 3 (`predictions/holdout_predictions.csv`) to push to `main`, then add and run `tests/test_predictions.py`.
+
+## Day 5, Sun 29 Nov 2026 (Final)
+**Planned:** Open PR from `avinash/pipeline-setup` into `main`, verify green GitHub Actions on `main`, write final 5-day summary, and submit form before 11:59 PM.
+**Done:**
+- Checked `origin/main`: no new commits (`predictions/holdout_predictions.csv` and `.github/workflows` still missing).
+- Ran full suite (`python -m pytest -q tests`): `22 passed, 1 warning in 3.49s`.
+- Prepared Pull Request URL (`https://github.com/kangna5125/mp035-g086/compare/main...avinash/pipeline-setup`) and final 5-day summary below.
+**Not done:**
+- `tests/test_predictions.py` (blocked — `predictions/holdout_predictions.csv` missing).
+- Merging PR / verifying green GitHub Actions tick on `main` (`.github/workflows` not pushed yet by Person 5).
+- Filling out the individual submission form (to be done by Avinash before 11:59 PM).
+**Blocked by:**
+- Person 2 (Model lead) & Person 3 (Service lead): `predictions/holdout_predictions.csv` missing.
+- Person 5 (Ops lead): `.github/workflows` CI workflow not on `main` yet.
+**Commits today:**
+- (Day 5 final log update commit)
+**Next:** Open PR on GitHub, add `tests/test_predictions.py` if Person 2/3 push `holdout_predictions.csv` before 11:59 PM, confirm green Actions tab once Person 5 pushes CI, merge PR, and submit the form.
+
+### 5-Day Summary (Person 4 — Avinash Kumar, S24CSEU0709)
+- **Day 1 (Wed 25 Nov):** Done — created branch `avinash/pipeline-setup`, set up `.venv` (`python3.12`), added `tests/test_longest_run.py` (`295762d`) and `tests/test_split.py` (`908c6e0`), created `docs/person4-daily-updates.md` (`4c27f8f`). Pytest: `3 passed`.
+- **Day 2 (Thu 26 Nov):** Initially blocked on `app/main.py` (`9ae7b42`); unblocked later that night after Person 3 merged `app/main.py` (`33d2a97`). Added `pytest.ini` + `tests/test_api.py` (`1a95472`) and updated log (`795e69e`). Pytest: `4 passed` API tests, `22 passed` total.
+- **Day 3 (Fri 27 Nov):** Done — verified handbook rules (3+ tests, `TestClient` used, no DVC CSV dependency), ran full suite twice from clean shell (`22 passed` both times), added line-by-line viva Q&As for all 4 test files (`8e8a89d`).
+- **Day 4 (Sat 28 Nov):** Blocked — merged `origin/main` (`fe636ce`); `predictions/holdout_predictions.csv` missing, so `tests/test_predictions.py` was not added/committed. Existing suite: `22 passed`. Logged (`31b504c`).
+- **Day 5 (Sun 29 Nov):** Final summary logged; existing suite: `22 passed, 1 warning in 3.49s`. `tests/test_predictions.py` still blocked on `predictions/holdout_predictions.csv`; GitHub Actions CI workflow (`.github/workflows`) not yet on `main`. PR ready to open from `avinash/pipeline-setup` into `main`.
