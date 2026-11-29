@@ -40,18 +40,18 @@ tracking:
 
 monitoring:
   psi:
-    pm25_today: null
-    wind_kmph: null
-    humidity_pct: null
-    temp_c: null
-    traffic_index: null
-    stubble_fires: null
-  most_drifted_feature: null
+    pm25_today: 0.0507
+    wind_kmph: 0.0356
+    humidity_pct: 0.0249
+    temp_c: 5.3131
+    traffic_index: 0.0897
+    stubble_fires: 0.0370
+  most_drifted_feature: temp_c
   mae_by_group:
-    'Central': null
-    'Residential': null
-    'Industrial': null
-  worst_served_group: null
-  mae_v1_on_check: null
-  mae_v2_on_check: null
-  decision: null
+    'Central': 35.721
+    'Residential': 12.433
+    'Industrial': 13.005
+  worst_served_group: Central
+  mae_v1_on_check: 19.349
+  mae_v2_on_check: 16.921
+  decision: promote
