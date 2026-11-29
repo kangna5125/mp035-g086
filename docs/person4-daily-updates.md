@@ -129,3 +129,17 @@
 - **Day 3 (Fri 27 Nov):** Done — verified handbook rules (3+ tests, `TestClient` used, no DVC CSV dependency), ran full suite twice from clean shell (`22 passed` both times), added line-by-line viva Q&As for all 4 test files (`8e8a89d`).
 - **Day 4 (Sat 28 Nov):** Blocked — merged `origin/main` (`fe636ce`); `predictions/holdout_predictions.csv` missing, so `tests/test_predictions.py` was not added/committed. Existing suite: `22 passed`. Logged (`31b504c`).
 - **Day 5 (Sun 29 Nov):** Final summary logged; existing suite: `22 passed, 1 warning in 3.49s`. `tests/test_predictions.py` still blocked on `predictions/holdout_predictions.csv`; GitHub Actions CI workflow (`.github/workflows`) not yet on `main`. PR ready to open from `avinash/pipeline-setup` into `main`.
+
+## Day 5 (continued), Sun 29 Nov 2026 — Stage 4 Complete
+**Planned:** Pull `origin/main` after Pratham's Stage 4 PR merged, add `tests/test_predictions.py`, run full pytest suite, commit and push.
+**Done:**
+- Fast-forwarded `avinash/pipeline-setup` to `origin/main` (`fe347be`, including `predictions/holdout_predictions.csv` and `.github/workflows/ci.yml`).
+- Added `tests/test_predictions.py` from `stage4-person4-tests.zip`.
+- Ran `python -m pytest -v tests/test_predictions.py`: `2 passed in 1.02s`.
+- Ran full suite (`python -m pytest -q tests`): `28 passed, 2 warnings in 5.50s`.
+**Not done:** Merging the final Stage 4 PR into `main` (ready on GitHub now).
+**Blocked by:** nothing (all 4 stages of Person 4's scope are now complete).
+**Commits today (continued):**
+- `7dbc58b` Stage 4: tests for holdout predictions file
+- (plus final log update)
+**Next:** Open and merge the final PR (`main <- avinash/pipeline-setup`) on GitHub and confirm the green CI tick in Actions.
